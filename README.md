@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0e0e,50:3d1a1a,100:5c1f1f&height=220&section=header&text=Juned+Dayala&fontSize=52&fontColor=FF6B6B&animation=fadeIn&fontAlignY=38&desc=Team+Lead+%40+Aurrum+Services+%E2%80%94+US+IT+%26+Technical+Recruiting&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0e0e,50:3d1a1a,100:5c1f1f&height=220&section=header&text=Juned+Dayala&fontSize=52&fontColor=FF6B6B&animation=fadeIn&fontAlignY=38&desc=Team+Lead+%40+Aurrum+Services+%E2%80%94+US+IT+and+Technical+Recruiting&descAlignY=58&descSize=16" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=21&duration=3000&pause=800&color=FF6B6B&center=true&vCenter=true&width=760&lines=Team+Lead+%40+Aurrum+Services;Sr.+Technical+Recruiter+%7C+US+IT+%26+Fintech+%2B+Healthcare;H1B+%2F+OPT+%2F+Visa+Transfer+Specialist;Core+IT+%C2%B7+Fintech+%C2%B7+Healthcare+%C2%B7+Insurance+%C2%B7+Logistics" alt="Typing SVG" />
 
