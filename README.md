@@ -118,3 +118,4 @@ Let's connect — whether you're a candidate, a client, or need guidance on H1B/
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5c1f1f,50:3d1a1a,100:1a0e0e&height=100&section=footer"/>
 
 </div>
+
